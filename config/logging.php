@@ -57,6 +57,12 @@ return [
             'channels' => explode(',', (string) env('LOG_STACK', 'single')),
             'ignore_exceptions' => false,
         ],
+        'database' => [
+            'driver' => 'custom',
+            'via' => App\Logging\DatabaseLogger::class,
+            'handler' => App\Logging\MySQLLoggingHandler::class,
+            'level' => 'debug'
+        ],
 
         'single' => [
             'driver' => 'single',
