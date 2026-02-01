@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # TifawinSouk
 
 **TifawinSouk** est une application web développée avec **Laravel** pour une PME marocaine spécialisée dans le commerce local.  
